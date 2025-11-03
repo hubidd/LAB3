@@ -14,7 +14,6 @@ def main():
         print("5. Koniec")
 
         choice = input("\nWybierz opcję od 1 do 5: ")
-
         if choice == "1":
             title = input("Podaj tytuł: ")
             author = input("Podaj autora: ")
@@ -38,10 +37,10 @@ def main():
             print(result)
 
         elif choice == "5":
-            print("Dziękujemy za skorzystanie z systemu biblioteki!")
+            print("Dowidzenia")
             break
         else:
-            print("Nieprawidłowy wybór. Spróbuj ponownie.")
+            print("Nieprawidłowy wybór.5")
 
 if __name__ == "__main__":
     main()

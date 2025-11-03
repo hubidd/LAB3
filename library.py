@@ -16,7 +16,11 @@ class Book:
         return f"{self.title} została zwrócona."
 class Library:
     def __init__(self):
-        self.books = []
+        self.books = [
+            Book("Pan Tadeusz","Adam Mickiewicz", 1834),
+            Book("Lalka","Bolesław Prus", 1890),
+            Book("1984","George Orwell", 1949)
+        ]
 
     def add_book(self, title, author, year):
         book = Book(title, author, year)
